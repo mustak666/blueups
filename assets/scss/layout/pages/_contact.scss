@@ -1,0 +1,86 @@
+@use '../../utils' as *;
+
+
+
+
+.tp-contect{
+	&-area{
+		@media #{$md}{
+			padding-top: 100px;
+			padding-bottom: 80px;
+		}
+		@media #{$xs}{
+			padding-top: 50px;
+			padding-bottom: 30px;
+		}
+	}
+	&-wrapper{
+		@media #{$md}{
+			margin-bottom: 30px;
+		}	
+	}
+	&-thumb{
+		@media #{$md}{
+			padding-bottom: 100px;
+		}
+		@media #{$xs}{
+			padding-bottom: 50px;
+		}
+	}
+	&-item{
+		@media #{$xs}{
+			display: block;
+			margin-bottom: 0;
+		}
+	}
+	&-form{
+		@media #{$lg,$md}{
+			margin-right: 0;
+		}
+		@media #{$xs}{
+			margin-right: 0;
+			margin-bottom: 30px;
+		}
+		& input {
+			border: 1px solid #C3CBDF;
+			border-radius: 10px;
+			padding: 15.5px 15px;
+			@media #{$xs}{
+				margin: 0;
+				margin-bottom: 20px;
+			}
+		}
+		& textarea {
+			border: 1px solid #C3CBDF;
+			border-radius: 10px;
+			padding: 15px;
+			height: 134px;
+		}
+	}
+	&-cta{
+		&-content{
+			& p{
+				& br{
+					@media #{$lg,$md,$xs}{
+						display: none;
+					}
+				}	
+			}
+		}
+		&-ads {
+			font-family: var(--tp-fonts-p);
+		}
+	}
+	&-title{
+		&::before {
+			position: absolute;
+			content: "";
+			width: 204px;
+			height: 1px;
+			background: #93FF61;
+			bottom: -10px;
+			left: 0;
+		}
+	}
+}
+

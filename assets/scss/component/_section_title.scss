@@ -1,0 +1,60 @@
+@use '../utils' as *;
+
+
+
+
+.tp-section{
+    &-subtitle {
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        line-height: 1;
+        letter-spacing: 1px;
+        color: var(--tp-heading-color);
+        border: 1px solid #0E0D26;
+        border-radius: 20px;
+        padding: 12.5px 20.6px;
+        display: inline-block;
+        @media #{$xs}{
+          padding: 9px 17px;
+        }
+        &-white{
+          border-color: var(--tp-white);
+          color: var(--tp-white);
+        }
+    }
+    &-title {
+        font-size: 80px;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        @media #{$lg}{
+           font-size: 65px;
+         }
+        @media #{$md}{
+           font-size: 50px;
+         }
+         @media #{$xs}{
+            font-size: 29px;
+          }
+          // & br{
+          //   @media #{$xs}{
+          //     display: none;
+          //   }
+          // }
+        &-medium{
+            font-size: 60px;
+            letter-spacing: 0;
+            @media #{$lg}{
+                font-size: 55px;
+              }
+            @media #{$xs}{
+                font-size: 30px;
+              }
+        }
+    }
+
+}
+
+.tp-cap{
+  text-transform: capitalize;
+}

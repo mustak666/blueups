@@ -1,0 +1,275 @@
+@use '../../utils' as *;
+
+
+
+.tpsarvice {
+	padding: 45px 40px;
+	padding-top: 41px;
+	border-radius: 20px;
+	&__title {
+		font-size: 60px;
+		@media #{$xl}{
+            font-size: 53px;
+         }
+		@media #{$xs}{
+            font-size: 35px;
+         }
+
+	}
+	&__content{
+		& p{
+			@media #{$xl,$xs}{
+				padding: 0;
+			 }
+		}
+	}
+}
+
+.tp-sarvice{
+	&-title{
+		&-long {
+			font-size: 60px;
+			margin: 0;
+			line-height: 1;
+			border: 1px solid #C3CBDF;
+			text-align: center;
+			border-radius: 20px;
+			padding: 45px 0;
+			@include transition(.3s);
+			&:hover{
+				background-color: var(--tp-theme-color);
+			}
+			@media #{$xl}{
+				font-size: 53px;
+			 }
+			@media #{$xs}{
+				font-size: 35px;
+				padding: 25px 0;
+			 }
+		}
+	}
+	&-spacing{
+		@media #{$xs}{
+			padding-top: 30px;
+			padding-bottom: 35px;
+		 }
+	}
+}
+
+.tp-sarvices{
+	&-spacing{
+		@media #{$lg,$md}{
+			padding-bottom: 80px;
+		 }
+		 @media #{$xs}{
+			padding-top: 40px;
+			padding-bottom:50px;
+		 }
+	}
+	&-wrapper{
+		@media #{$md}{
+			padding-top: 10px;
+			margin-bottom: 20px;
+		 }
+	}
+	&-item{
+		@media #{$xs}{
+			display: block;
+		 }
+		@media #{$sm}{
+			display: flex;
+		 }
+		&-border{
+			border-top: 1px solid var(--tp-white);
+			&-bottom{
+				border-bottom: 1px solid var(--tp-white);
+			}
+		}
+		&.hover-active{
+			&.active{
+				& .tp-sarvices-link{
+					& .tp-btn-border{
+						background-color: var(--tp-theme-color);
+   						 color: #0E0D26;
+							border-color: transparent;
+					}
+					& .tp-btn-icon-border-white{
+						background-color: var(--tp-theme-color);
+   						 color: #0E0D26;
+						 border-color: transparent;
+					}
+				}
+			}
+		}
+	}
+	&-meta{
+		@media #{$xs}{
+			margin-bottom: 10px;
+			display: block;
+		 }	
+	}
+	&-list{
+		& ul{
+			& li{
+				color: var(--tp-white);
+				font-family: var(--tp-fonts-p);
+				display: inline-flex;
+				align-items: center;
+				margin-bottom: 20px;
+				@media #{$xs}{
+				font-size: 17px;
+				margin-bottom: 15px;
+				 }
+				& svg{
+					margin-right: 11px;
+					& path{
+						color: #0E0D26;
+					}
+				}
+			}
+		}
+	}
+	&-thumb{
+		margin-left: -15px;
+		@media #{$xl}{
+			margin-left: 0;
+			margin-right: -30px;
+		 }
+		@media #{$lg}{
+			margin: 0;
+			margin-right: -30px;
+			height: 100%;
+			display: flex;
+			align-items: center;
+			
+		 }
+		@media #{$md,$xs}{
+			margin: 0;
+			margin-bottom: 10px;
+			
+		 }
+		& img{
+			max-width: inherit;
+			@media #{$xl,$lg,$md,$xs,$sm}{
+				max-width: 100%;
+			 }
+		}
+	}
+	&-title {
+		margin: 0;
+		@media #{$xs}{
+			margin-bottom: 10px;
+		 }
+		 &-wrapper{
+			@media #{$xs}{
+				margin-bottom: 40px;
+			 }
+		 }
+	}
+	&-content{
+		@media #{$xs}{
+			margin-bottom: 20px;
+		 }
+		& p{
+			@media #{$xs}{
+				padding: 0;
+				font-size: 17px;
+			 }
+		}
+	}
+}
+
+
+
+
+
+.tpsdetails{
+	&__deg {
+		font-size: 20px;
+		font-weight: 700;
+		color: #0E0D26;
+		line-height: 1.4;
+		display: block;
+	}
+	&__bottom{
+		&--list{
+			&-wrapper{
+				@media #{$lg,$xs}{
+					display: block;
+				 }
+			}
+			&-item{
+				& p{
+					color: #5D5D5D;
+					margin-bottom: 16px;
+					& svg{
+						transform: translateY(-1px);
+						margin-right: 8px;
+					}
+				}
+			}
+		}
+	}
+	&__cta {
+		background: #E6F3F0;
+		border-radius: 20px;
+		padding: 32px 29px;
+		@media #{$md}{
+            width: 60%;
+        }
+		&-icon {
+			display: inline-block;
+			margin-right: 10px;
+		}
+		&-item{
+			& a{
+				font-size: 15px;
+				font-weight: 500;
+				color: #5D5D5D;
+			}
+		}
+
+	}
+}
+
+.tp-sarvice-details{
+	&-area{
+		@media #{$md}{
+           padding-top: 100px;
+		   padding-bottom: 90px;
+        }
+		@media #{$xs}{
+           padding-top: 70px;
+		   padding-bottom: 60px;
+        }
+	}
+	&-right{
+		& ul{
+			& li{
+				margin-bottom: 10px;
+				& a{
+					display: inline-flex;
+					align-items: center;
+					justify-content: space-between;
+					width: 100%;
+					font-size: 20px;
+					font-weight: 700;
+					color: #0E0D26;
+					line-height: 1;
+					border-radius: 20px;
+					border: 1px solid #E6F3F0;
+					padding: 19px 30px;
+					@media #{$xl}{
+						font-size: 18px;
+					 }
+					&:hover{
+						background-color: var(--tp-theme-color);
+					}
+				}
+			}
+		}
+	}
+}
+
+
+

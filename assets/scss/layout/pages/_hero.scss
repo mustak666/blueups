@@ -1,0 +1,240 @@
+@use '../../utils' as *;
+
+
+.tp-hero{
+    &-spacing {
+        padding-top:240px;
+        padding-bottom: 340px;
+        @media #{$md}{
+            padding-top: 200px;
+            padding-bottom: 250px;
+         }
+        @media #{$xs}{
+            padding: 120px 0;
+         }
+         &-sec{
+            padding-top: 222px;
+            padding-bottom: 32px;
+            @media #{$lg}{
+                padding-top: 150px;
+               
+             }
+            @media #{$md}{
+                padding-top: 130px;
+             }
+             @media #{$xs}{
+              padding-top: 115px;
+              }
+         }
+    }
+    &-pretitle {
+        font-size: 160px;
+        font-family: var(--tp-fonts-italiana);
+        display: inline-flex;
+        align-items: center;
+        color: var(--tp-white);
+        & img{
+            border-radius: 999px;
+            @media #{$lg}{
+                margin-right: 30px;
+             }
+            @media #{$md}{
+                margin-right: 30px;
+                width: 25%;
+             }
+            @media #{$xs}{
+                margin-right: 0;
+                width: 25%;
+             }
+        }
+        @media #{$xl,$lg}{
+            font-size: 120px;
+         }
+        @media #{$md}{
+            font-size: 85px;
+         }
+        @media #{$xs}{
+            font-size: 55px;
+            margin-bottom: 15px;
+         }
+        @media #{$sm}{
+            font-size: 79px;
+            
+         }
+         &-sec{
+            letter-spacing: -0.5px;
+            line-height: 1;
+            @media #{$xl}{
+                font-size: 30px;
+             }
+            @media #{$lg}{
+                font-size: 25px;
+             }
+            @media #{$md}{
+                font-size: 20px;
+                margin-bottom: 20px;
+             }
+            @media #{$xs}{
+                font-size: 20px;
+                margin-bottom: 20px;
+             }
+             & img{
+                @media #{$lg}{
+                  max-width: 10%;
+                 }
+                @media #{$md}{
+                  max-width: 7%;
+                  margin-right: 10px;
+                 }
+                @media #{$xs}{
+                  max-width: 13%;
+                  margin-right: 10px;
+                 }
+             }
+         }
+    }
+    &-title {
+        font-size: 160px;
+        letter-spacing: -2.5px;
+        line-height: .95;
+        @media #{$xl,$lg}{
+            font-size: 120px;
+         }
+         @media #{$md}{
+            font-size: 85px;
+         }
+         @media #{$xs}{
+            font-size: 60px;
+         }
+         @media #{$sm}{
+            font-size: 74px;
+            
+         }
+        & p{
+            font-size: 20px;
+            font-family: var(--tp-fonts-body);
+            text-transform: lowercase;
+            line-height: 1.4;
+            transform: translateY(-5px);
+            @media #{$lg,$md}{
+                padding-left: 0;
+                padding-top: 30px;
+             }
+             @media #{$xs}{
+                font-size: 14px;
+                padding-left: 0;
+                padding-top: 30px;
+             }
+        }
+        // index-2
+        &-sec{
+            font-size: 130px;
+            line-height: 1.050;
+            & span{
+                font-family: var(--tp-fonts-italiana);
+                font-size: 180px;
+                text-transform: capitalize;
+                margin-bottom: 7px;
+                @media #{$xxlm}{
+                    font-size: 150px;
+                 }
+                @media #{$xl}{
+                    font-size: 130px;
+                 }
+                 @media #{$lg,$md}{
+                    font-size: 100px;
+                 }
+                 @media #{$md}{
+                    font-size: 90px;
+                 }
+                 @media #{$xs}{
+                    font-size: 75px;
+                 }
+                 @media #{$sm}{
+                    font-size: 110px;
+                 }
+            }
+            @media #{$xxlm}{
+               font-size: 110px;
+            }
+            @media #{$xl}{
+               font-size: 90px;
+            }
+            @media #{$lg,$md}{
+				font-size: 65px;
+			 }
+            @media #{$xs}{
+				font-size: 55px;
+			 }
+            @media #{$sm}{
+				font-size: 80px;
+			 }
+        }
+        // index-2
+    }
+    &-shape {
+        right: 10px;
+        top: 45px;
+        @media #{$lg,$md}{
+            top: 52%;
+         }
+         & img{
+            @media #{$md}{
+                width: 40%;
+             } 
+         }
+         &-sec{
+            left: 0;
+            bottom: -25%;
+            @media #{$xxl}{
+               left: -10%;
+               }
+         }
+    }
+    &-thumb{
+        right: 0;
+        bottom: 0;
+        text-align: end;
+        @media #{$md}{
+         bottom: 87px;
+        }
+        @media #{$xs}{
+          position: inherit;
+          margin-top: 30px;
+        }
+        & img{
+            @media #{$xxlm}{
+              max-width: 83%;
+             }
+            @media #{$xl}{
+              max-width: 75%;
+             }
+            @media #{$lg}{
+              max-width: 64%;
+             }
+            @media #{$md}{
+              max-width: 47%;
+             }
+        }
+    }
+    &-content{
+      &-sec{
+         @media #{$xs}{
+           margin-bottom: 25px;
+           }
+      }
+    }
+}
+
+.tp-solid-img {
+	margin-top: -270px;
+	position: relative;
+    @media #{$md}{
+        margin-top: -200px;
+        margin-bottom: 0;
+     }
+    @media #{$xs}{
+        margin-top: -85px;
+        margin-bottom: 0;
+     }
+}

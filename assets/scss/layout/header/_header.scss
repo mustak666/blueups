@@ -1,0 +1,236 @@
+@use '../../utils' as *;
+
+
+.tp-header{
+    &-long{
+        margin: 0 180px;
+        @media #{$xxlm,$xl}{
+            margin: 0;
+        }
+        @media #{$lg,$md}{
+            margin: 0 50px;
+        }
+        @media #{$xs}{
+            margin: 0 10px;
+        }
+        // index-2
+        &-sec{
+            margin: 0 104px;
+            padding: 0 50px;
+            @media #{$xxlm}{
+                padding: 0;
+                margin: 0 50px;
+            }
+            @media #{$xl}{
+                padding: 0;
+                margin: 0 20px;
+            }
+            @media #{$lg}{
+                margin: 0;
+            }
+            @media #{$md}{
+                margin: 0;
+                padding: 0 20px;
+            }
+            @media #{$xs}{
+               margin: 0;
+               padding: 0 10px;
+            }
+        }
+        // index-2
+    }
+    &-transparent{
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 2;
+    }
+    &-border{
+      &::before{
+        position: absolute;
+        content: "";
+        background-color: #E6F3F0;
+        width: 100%;
+        height: 1px;
+        left: 0;
+        bottom: 0;
+        opacity: .6;
+      }
+    //   index-2
+    &-sec{
+        z-index: 1;
+        border-radius: 0px 0px 20px 20px;
+        &::after{
+            position: absolute;
+            content: "";
+            border: 0.05px solid #fff;
+            width: 100%;
+            height: 100%;
+            border-radius: 0px 0px 20px 20px;
+            opacity: 0.05;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+        
+    }
+    //   index-2
+    }
+    &-menu{
+        @media #{$xl}{
+           padding-left: 60px;
+        }
+        @media #{$lg}{
+           padding-left: 0;
+        }
+        & ul{
+            & li{
+                display: inline-block;
+                margin-right: 17px;
+                position: relative;
+                & a{
+                    color: #fff;
+                    font-size: 14px;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                    line-height: 1;
+                    padding: 55px 0;
+                    display: inline-block;
+                    & svg{
+                        margin-left: 3px;
+                        @include transition(.3s);
+                    }
+
+                }
+
+                & .sub-menu{
+                    position: absolute;
+                    background-color: #fff;
+                    width: 200px;
+                    top: 110%;
+                    opacity: 0;
+                    visibility: hidden;
+                    text-align: start;
+                    @include transition(.4s);
+                    & li{
+                        display: block;
+                        margin: 0;
+                        position: relative;
+                        & a{
+                            color: var(--tp-heading-color);
+                            display: block;
+                            padding: 12px 14px;
+                            margin-bottom: 1px;
+                            position: relative;
+                            z-index: 1;
+                            &::before{
+                                position: absolute;
+                                content: "";
+                                width: 0;
+                                height: 100%;
+                                background-color: var(--tp-theme-color);
+                                top: 0;
+                                left: auto;
+                                right: 0;
+                                @include transition(.4s);
+                                z-index : -1;
+                            }
+                            &:hover{
+                                color: #fff;
+                                &::before{
+                                    width: 100%;
+                                    left: 0;
+                                    right: auto;
+                                }
+                            }
+                        }
+                        & .sub-menu{
+                            position: absolute;
+                            left: 102%;
+                            top: 10px;
+                            opacity: 0;
+                            visibility: hidden;
+                            @include transition(.4s);
+                        }
+                        &:hover{
+                            & .sub-menu{
+                                opacity: 1;
+                                visibility: visible;
+                                top: 0;
+                            }
+                        }
+                    }
+                }
+                &:hover >{
+                    & a{
+                        color: var(--tp-theme-color);
+                        & svg{
+                            transform: rotate(90deg);
+                        }
+                    }
+                   & .sub-menu{
+                    opacity: 1;
+                    visibility: visible;
+                    top: 100%;
+                   } 
+                }
+            }
+        }
+        &-sec{
+            @media #{$xl}{
+                padding-left: 50px;
+            }
+        }
+    }
+}
+
+
+// sticky-header
+.sticky-header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	background: #000;
+	z-index: 9;
+    -webkit-animation: .7s ease-in-out 0s normal none 1 running fadeInDown;
+    animation: .7s ease-in-out 0s normal none 1 running fadeInDown;
+    padding: 0 154px;
+
+    @media #{$xxl}{
+        padding: 0 150px;
+        margin: 0;
+    }
+    @media #{$xxlm}{
+        margin: 0;
+        padding: 0 50px;
+    }
+    @media #{$xl,$lg}{
+        padding: 0 20px;
+        margin: 0;
+    }
+    @media #{$md}{
+        padding: 0 30px;
+    }
+    @media #{$xs}{
+       padding: 0 10px;
+    }
+}
+
+
+@keyframes tpfadeInDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-100%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .tpfadeInDown {
+    animation: fadeInDown 1s ease-out forwards;
+  }
+  

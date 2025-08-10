@@ -1,0 +1,83 @@
+@use '../../utils' as *;
+
+
+
+
+.tp-video{
+	&-up{
+		margin-top: -275px;
+		@media #{$md}{
+           margin-top: -200px;
+        }
+		@media #{$xs}{
+           margin-top: -110px;
+        }
+	}
+	&-play {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translateX(-50%) translateY(-50%);
+		& a {
+			width: 100px;
+			height: 100px;
+			background: #FFFFFF;
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			position: relative;
+			z-index: 1;
+			@media #{$lg}{
+				width: 90px;
+				height: 90px;
+			 }
+			@media #{$md}{
+				width: 75px;
+				height: 75px;
+			 }
+			@media #{$xs}{
+				width: 50px;
+				height: 50px;
+			 }
+			& svg{
+				color: var(--tp-theme-color);
+				@media #{$md}{
+					width: 20px;
+				 }
+				@media #{$xs}{
+					width: 15px;
+				 }
+			}
+			&::before{
+				position: absolute;
+				content: "";
+				width: 122px;
+				height: 122px;
+				background-color: var(--tp-white);
+				z-index: -1;
+				border-radius: 50%;
+				opacity: .6;
+				left: auto;
+				top: auto;
+				@media #{$lg}{
+					width: 110px;
+					height: 110px;
+				 }
+				@media #{$md}{
+					width: 95px;
+					height: 95px;
+				 }
+				 @media #{$xs}{
+					width: 65px;
+					height: 65px;
+				 }
+			}
+		}
+	}
+}
+
+
+
+
+

@@ -1,0 +1,82 @@
+@use '../../utils' as *;
+
+
+
+
+.tpteam{
+    &__title {
+        font-size: 30px;
+        letter-spacing: -0.5px;
+        @media #{$lg}{
+           font-size: 25px;
+        }
+    }
+    &__thumb{
+        overflow: hidden;
+        @media #{$xs}{
+            margin-bottom: 30px;
+        }
+        @media #{$sm}{
+            margin-bottom: 0;
+        }
+        
+        & img{
+            @include transition(.4s);
+            &:hover{
+                transform: scale(1.1);
+            }
+            @media #{$xs,$md}{
+                width: 100%;
+            }
+            
+  
+        }
+    }
+    &__wrapper{
+        @media #{$xs}{
+            margin-bottom: 0;
+            padding: 0;
+        }
+    }
+    &__social {
+        background: var(--tp-theme-color);
+        display: inline-block;
+        border-radius: 10px;
+        padding: 0 18px;
+        line-height: 1;
+        & a{
+            color: #0E0D26;
+            margin-right: 23px;
+            display: inline-flex;
+            align-items: center;
+            padding: 11px 0;
+            &:last-child{
+                margin: 0;
+            }
+            &:hover{
+                color: #fff;
+            }
+        }
+    }
+}
+
+
+
+
+.tp-team{
+    &-shape {
+        right: -2%;
+        top: -29%;
+        z-index: -1;
+    }
+    &-spacing{
+        @media #{$md}{
+            padding-top: 100px;
+            padding-bottom: 50px;
+        }
+        @media #{$xs}{
+            padding-top: 80px;
+            padding-bottom: 30px;
+        }
+    }
+}

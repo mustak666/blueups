@@ -1,0 +1,78 @@
+@use '../../utils' as *;
+
+
+
+
+.tp-brand{
+    &-active{
+        &-sec{
+            @media #{$xs}{
+                padding: 45px 0;
+             } 
+        }
+    }
+    &-spacing{
+        &-text{
+            @media #{$xl,$lg}{
+                padding-top: 100px;
+            }
+            @media #{$md}{
+               padding-top: 80px;
+             }
+             @media #{$xs}{
+               padding-top: 50px;
+               padding-bottom: 40px;
+             }
+        }
+    }
+   &-larg{
+    &-spacing{
+        @media #{$md}{
+           padding: 60px 0;
+        }
+        @media #{$xs}{
+           padding: 45px 0;
+        }
+    }
+    &-item{
+        & span{
+            font-size: 60px;
+            letter-spacing: -2.5px;
+            font-weight: 700;
+            @media #{$md,$xs}{
+                font-size: 35px;
+            }
+            & svg{
+                margin-left: 30px;
+                @media #{$md,$xs}{
+                    width: 50px;
+                    height: 50px;
+                }
+            }
+        }
+        &-sec{
+            & span{
+                & svg{
+                    margin-right: 30px;
+                    margin-left: 0;
+                }
+            }
+        }
+    }
+    &-top {
+        margin-bottom: -99px;
+        transform: rotate(4deg);
+        @media #{$md}{
+           margin-bottom: -60px;;
+        }
+        @media #{$xs}{
+           margin-bottom: 0;;
+        }
+    }
+    &-bottom {
+        transform: rotate(-4deg);
+    }
+   } 
+}
+
+

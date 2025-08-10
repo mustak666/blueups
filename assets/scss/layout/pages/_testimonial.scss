@@ -1,0 +1,193 @@
+@use '../../utils' as *;
+
+
+.tp-testi-brand-title {
+	font-size: 160px;
+	letter-spacing: -2.5px;
+    & span{
+        color: rgba(255, 255, 255, 0.60);
+    }
+    @media #{$md}{
+       font-size: 100px;
+    }
+    @media #{$xs}{
+       font-size: 60px;
+    }
+    & img{
+        @media #{$md}{
+            width: 10%;
+            margin-left: 60px;
+        }
+        @media #{$xs}{
+            width: 10%;
+            margin-left: 80px;
+        }
+    }
+}
+
+
+.tp-testi{
+    &-top{
+        @media #{$xl,$lg,$md}{
+          margin-bottom: 80px;
+        }
+        @media #{$xs}{
+            margin-bottom: 50px;
+         }
+    }
+    &-about{
+        @media #{$md}{
+            margin-bottom: 30px;
+         }
+         &-content{
+            @media #{$xs}{
+                margin-bottom: 30px;
+              }
+            & p{
+                @media #{$xs}{
+                    padding: 0;
+                  }
+            }
+         }
+    }
+    &-thumb{
+        &-bottom{
+            z-index: 1;
+            @media #{$md}{
+                text-align: start;
+             }
+            &-shape{
+                top: -20%;
+                right: -46%;
+                z-index: -1;
+            }
+        }
+    }
+    &-revirse {
+      
+        @media #{$md,$xs,$sm}{
+            flex-direction: column-reverse;
+        }
+    }
+    &-brand{
+        margin-bottom: 80px;
+    }
+    
+    &-spacing {
+        padding-bottom: 426px;
+        @media #{$md}{
+            padding-bottom: 250px;
+        }
+        @media #{$xs}{
+            padding-bottom: 150px;
+        }
+        &-sec{
+            @media #{$xl,$lg}{
+                padding-bottom: 100px;
+              } 
+              @media #{$md}{
+                padding-top: 70px;
+                padding-bottom: 85px;
+             } 
+             @media #{$xs}{
+                padding-top: 40px;
+                padding-bottom: 50px;
+              }
+        }
+    }
+    &-author{
+        &-thumb{
+            @media #{$xs}{
+                margin-right: 0;
+              }
+            & img{
+                @media #{$xs}{
+                    max-width: 80%;
+                  }
+            }
+        }
+        &-title{
+            font-size: 30px;
+            letter-spacing: -0.5px;
+            margin-bottom: 1px;
+            &-sec{
+                font-size: 20px;
+                letter-spacing: 0;
+                margin-bottom: 10px;
+                @media #{$xs}{
+                  margin-bottom: 0;
+                  }
+            }
+        }
+        &-content{
+            @media #{$md,$xs}{
+                margin-bottom: 20px;
+            }
+        }
+    }
+
+    &-icon{
+        & span{
+            & svg{
+                color: var(--tp-theme-color);
+                margin: 0 4px;
+            }
+        }
+        @media #{$md,$xs}{
+         margin-bottom: 20px;  
+        }
+    }
+    &-deg {
+        font-size: 40px;
+        line-height: 1.4;
+        margin: 0;
+        @media #{$md,$xs}{
+            font-size: 25px;
+        }
+        &-sec{
+            line-height: 1;
+            @media #{$xl}{
+                font-size: 35px;
+            }
+            @media #{$lg}{
+                font-size: 30px;
+            }
+        }
+    }
+    &-shape{
+        &-left{
+            left: 0;
+            bottom: 0;
+            @media #{$xxlm}{
+               bottom: 19%;
+              }
+        }
+        &-right{
+            top: 27%;
+            right: 0;
+            @media #{$xxlm,$xl}{
+              top: 13%;
+            }
+        }
+    }
+}
+
+.tp-swiper-button{
+    & svg{
+        color: var(--tp-theme-color);
+        @include transition(.3s)
+
+    }
+    &:hover{
+        & svg{
+            color: rgba(255, 255, 255, 0.60);
+        }
+    }
+}
+
+.tp-testimonial-active{
+    @media #{$md,$xs}{
+       margin: 0;
+       margin-bottom: 30px;
+    }
+}

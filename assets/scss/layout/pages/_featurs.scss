@@ -1,0 +1,95 @@
+@use '../../utils' as *;
+
+
+
+.tpfeaturs{
+    padding: 40px 35px;
+    min-height: 563px;
+    border-radius: 20px;
+    @include transition(.4s);
+    filter: drop-shadow(0px 4px 13px rgba(19, 16, 34, 0.06)) drop-shadow(0px 4.8px 24.4px rgba(19, 16, 34, 0.10));
+    @media #{$xl}{
+        min-height: 480px;
+        padding: 40px 30px;
+    }
+    @media #{$lg}{
+        min-height: 400px;
+        padding: 40px 15px;
+    }
+    @media #{$md}{
+        min-height: 455px;
+    }
+    @media #{$xs}{
+        min-height: 412px;
+    }
+    &::before{
+        position: absolute;
+        content: "";
+        background-image: url(../img/featurs-img/featurs-bg.jpg);
+        width: 100%;
+        height: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        @include transition(.4s);
+    }
+    &::after{
+        position: absolute;
+        content: "";
+        background-color: #0E0D26;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        left: 0;
+        bottom: 0;
+        border-radius: 20px;
+        opacity: 0;
+        @include transition(.4s);
+    }
+    &__icon{
+        & svg{
+            color: #D2EBE5;
+            @include transition(.4s);
+            @media #{$lg,$md,$xs}{
+              width: 55px;
+            }
+        }
+    }
+    &__title{
+        font-size: 30px;
+        letter-spacing: -0.5px;
+     }
+
+        &:hover{
+            &::before{
+                opacity: 1;
+            }
+            &::after{
+                opacity: .8;
+            }
+            & .tpfeaturs__icon{
+              & svg{
+                color: #B3DE4F;
+              }
+            }
+        }
+}
+
+
+.tp-featurs-spacing {
+    @media #{$md}{
+        padding-top: 80px;
+        padding-bottom: 40px;
+      }
+    @media #{$xs}{
+        padding-top: 60px;
+        padding-bottom: 20px;
+      }
+	
+}
+
+
+
+

@@ -1,0 +1,72 @@
+@use '../../utils' as *;
+
+
+
+
+
+.tp-gallery{
+	&-area{
+		@media #{$md}{
+			padding-bottom: 80px;
+		}
+		@media #{$xs}{
+			padding: 0;
+		}
+	}
+	&-bg {
+		min-height: 1160px;
+		background-position: center;
+		background-repeat: no-repeat;
+		@media #{$md}{
+			min-height: 700px;
+		}
+		@media #{$xs}{
+			min-height: 400px;
+		}
+	}
+	&-img {
+		border-radius: 20px;
+		box-shadow: 0px 34.286px 45.714px -11.429px rgba(0, 0, 0, 0.07);
+		&-1{
+			top: 13%;
+			left: 6%;
+		}
+		&-2{
+			top: 52%;
+			left: 0;
+		}
+		&-3{
+			left: 12%;
+			bottom: 0;
+		}
+		&-4{
+			top: 13%;
+			left: 34%;
+		}
+		&-5{
+			right: 33%;
+			bottom: 16%;
+		}
+		&-6{
+			top: 0;
+			right: 12%;
+		}
+		&-7{
+			top: 43%;
+			right: 3%;
+		}
+		&-8{
+			right: 0;
+			bottom: 15%;
+		}
+	}
+	&-content{
+		& p{
+			& br{
+				@media #{$xs}{
+					display: none;
+				}
+			}
+		}
+	}
+}

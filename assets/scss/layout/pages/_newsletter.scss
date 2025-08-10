@@ -1,0 +1,59 @@
+@use '../../utils' as *;
+
+
+
+.tp-newsletter{
+
+    &-spacing{
+        @media #{$md,$xs}{
+          padding-top: 60px;
+        }
+    }
+    &-content {
+        @media #{$md}{
+            padding-left: 30px;
+            margin-bottom: 20px;
+        }
+        @media #{$xs}{
+           margin-bottom: 20px;
+        }
+    }
+
+    &-cta{
+        @media #{$md,$xs}{
+            padding-left: 0;
+        }
+        & form{
+            & input{
+                border: 2px solid #72777D;
+                border-radius: 40px;
+                height: 72px;
+                padding: 0 30px;
+                color: #fff;
+                @media #{$xs}{
+                   margin-bottom: 15px;
+                }
+                @media #{$sm}{
+                   margin-bottom: 0;
+                }
+            }
+            & button {
+                position: absolute;
+                right: 10px;
+                top: 50%;
+                transform: translateY(-50%);
+                padding: 15px 39px;
+                @media #{$xs}{
+                   position: unset;
+                   transform: inherit;
+                }
+                @media #{$sm}{
+                   position: absolute;
+                    transform: translateY(-50%);
+                    top: 50%;
+                   
+                }
+            }
+        }
+    }
+}

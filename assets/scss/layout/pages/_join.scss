@@ -1,0 +1,89 @@
+@use '../../utils' as *;
+
+
+.tp-join{
+    &-img{
+        @media #{$xs}{
+            margin-top: 20px;
+        }
+    }
+    &-spacing{
+        padding-top: 80px;
+        padding-bottom: 100px;
+        @media #{$xs}{
+           padding-top: 35px;
+           padding-bottom: 40px;
+        }
+        &-sec{
+            @media #{$xl,$lg}{
+               padding-bottom: 100px;
+            } 
+            @media #{$md}{
+               padding-bottom: 70px;
+            }
+            @media #{$xs}{
+               padding-top: 35px;
+               padding-bottom: 60px;
+            }
+        }
+    }
+    &-title {
+        font-size: 60px;
+        margin: 0;
+        @media #{$md}{
+            font-size: 45px;
+        }
+        @media #{$xs}{
+           font-size: 45px;
+           margin-bottom: 30px;
+        }
+        &-sec{
+            margin-bottom: 17px;
+            @media #{$lg}{
+               font-size: 55px;
+            }
+        }
+    }
+    &-overlay{
+        z-index: 2;
+        &::before{
+            position: absolute;
+            content: "";
+            background-color: #0E0D26;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            top: 0;
+            opacity: .8;
+            z-index: -1;
+        }
+    }
+    &-link{
+        text-align: end;
+        @media #{$xs}{
+            text-align: start;
+            }
+    }
+    &-content{
+        &-sec{
+            @media #{$lg}{
+                margin-bottom: 40px;
+               }
+        }
+    }
+    &-box {
+        border: 1px solid var(--tp-theme-color);
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 20px;
+        padding: 75px;
+        @media #{$lg}{
+            padding: 40px;
+           }
+        @media #{$md}{
+            padding: 30px;
+        }
+        @media #{$xs}{
+            padding: 25px;
+        }
+    }
+}

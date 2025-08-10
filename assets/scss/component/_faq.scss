@@ -1,0 +1,50 @@
+@use '../utils' as *;
+
+
+
+
+
+
+.faq{
+  &-button {
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 20px;
+    width: 100%;
+    text-align: start;
+    border: 0;
+    padding: 33px 28px;
+    padding-bottom: 14px;
+    background-color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    & svg{
+      transform: rotate(180deg);
+    }
+    &.collapsed {
+      border: 1px solid #C3CBDF;
+      padding: 23px 28px;
+      & svg{
+        transform: rotate(0);
+      }
+    }
+  }
+  &-item {
+    margin-bottom: 20px;
+    box-shadow: 0px 5.714px 45.714px 0px rgba(0, 0, 0, 0.03), 0px 34.286px 45.714px -11.429px rgba(0, 0, 0, 0.07);
+    border-radius: 20px;
+  }
+  &-heading {
+    margin: 0;
+  }
+  &-body {
+    padding: 0 28px;
+    padding-bottom: 20px;
+    a p{
+      margin: 0;
+    }
+  }
+}
+
+

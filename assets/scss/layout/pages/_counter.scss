@@ -1,0 +1,29 @@
+@use '../../utils' as *;
+
+
+.tp-counter{
+	&-area{
+		@media #{$xs}{
+           padding-top: 45px;
+           padding-bottom: 25px;
+        }
+	}
+	&-title {
+		font-size: 80px;
+		letter-spacing: -2.5px;
+	}
+	&-wrapper{
+		@media #{$md,$xs}{
+			flex-wrap: wrap;
+		}
+	}
+	&-item{
+		@media #{$md}{
+			width: 50%;
+		}
+		@media #{$xs}{
+			width: 100%;
+			text-align: center;
+		}
+	}
+}
